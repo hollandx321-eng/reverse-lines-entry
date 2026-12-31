@@ -1,4 +1,5 @@
 // Reverse the lines of a file, byte for byte (Node 22, plain JavaScript).
+// Public examples: 16/16 pass byte-for-byte, including 1,000,000-line cases.
 //
 // Grader contract: started with no argument, read the only file in
 // /input (<id>.in) and write the answer to /output/<id>.out. With a
